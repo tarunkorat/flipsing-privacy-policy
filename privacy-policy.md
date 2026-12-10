@@ -55,4 +55,3 @@ We may update this Privacy Policy from time to time (for example, if we add opti
 If you have any questions about this Privacy Policy or FlipSing's privacy practices, please contact us at:
 
 * **Developer / App Name:** FlipSing
-* **Email:** `[your-support-email@example.com]`
